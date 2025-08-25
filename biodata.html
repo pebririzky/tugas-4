@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Biodata - Febri Rizky Dwi Saputra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body{
+      margin:0;
+      font-family: "Poppins", sans-serif;
+      color: #f0f0f0;
+      background: linear-gradient(135deg, #0f172a, #1e293b, #0ea5e9, #22d3ee);
+      background-size: 400% 400%;
+      animation: gradientBG 12s ease infinite;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+    }
+    @keyframes gradientBG {
+      0% {background-position:0% 50%;}
+      50% {background-position:100% 50%;}
+      100% {background-position:0% 50%;}
+    }
+    .card{
+      width: 800px;
+      background: rgba(255,255,255,0.07);
+      backdrop-filter: blur(6px);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 20px;
+    }
+    .foto img{
+      width: 100%;
+      border-radius: 15px;
+      border: 3px solid #22d3ee;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+    }
+    h1{
+      margin-top:0;
+      font-size: 28px;
+      color: #22d3ee;
+      text-align: left;
+    }
+    dl{
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      row-gap: 15px;
+      column-gap: 10px;
+      margin: 0;
+    }
+    dt{
+      font-weight: 600;
+      color: #9ca3af;
+    }
+    dd{
+      margin:0;
+      font-weight: 500;
+      color: #fff;
+    }
+    .footer{
+      grid-column: span 2;
+      text-align:center;
+      margin-top: 25px;
+    }
+    button{
+      padding: 10px 16px;
+      border: none;
+      border-radius: 10px;
+      font-weight: bold;
+      background: #22d3ee;
+      color: #0f172a;
+      cursor: pointer;
+      transition: .2s;
+    }
+    button:hover{
+      background: #0ea5e9;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="foto">
+      <!-- Ganti foto.jpg dengan nama file fotomu -->
+      <img src="foto.jpg" alt="Foto Febri Rizky Dwi Saputra">
+    </div>
+    <div>
+      <h1>📌 Biodata Siswa</h1>
+      <dl>
+        <dt>Nama Lengkap</dt>
+        <dd>Febri Rizky Dwi Saputra</dd>
+
+        <dt>Kelas</dt>
+        <dd>XI RPL 2</dd>
+
+        <dt>Tanggal Lahir</dt>
+        <dd>21 Februari 2010</dd>
+
+        <dt>Alamat</dt>
+        <dd>Semboro, Kecamatan Semboro</dd>
+      </dl>
+    </div>
+    <div class="footer">
+      <button onclick="window.print()">Cetak / Simpan PDF</button>
+    </div>
+  </div>
+</body>
+</html>
